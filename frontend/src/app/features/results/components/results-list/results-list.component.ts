@@ -143,6 +143,11 @@ export class ResultsListComponent implements OnInit {
 				next: (res) => {
 					this.rows.set(res.data ?? []);
 					this.generatedAt.set(new Date());
+					this.selectedClass.set('');
+					this.selectedSection.set('');
+					this.selectedExamType.set('');
+					this.selectedMonth.set(new Date().getMonth() + 1);
+					this.selectedYear.set(new Date().getFullYear());
 					this.loading.set(false);
 				},
 				error: () => {
